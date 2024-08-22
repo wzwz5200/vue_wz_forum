@@ -44,7 +44,7 @@ onMounted(() => {
 </script>
 <template>
 
-<n-grid x-gap="12"  :y-gap="125" :cols="1">
+<n-grid x-gap="12"  :y-gap="15" :cols="1">
       <n-gi v-for='(item,index) in lists'>
       <div class="light-green"  >
 
